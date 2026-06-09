@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VISUALS | by MR.Tsh </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <canvas id="particleCanvas"></canvas>
+
+    <header>
+        <div class="logo glitch" data-text="VISUALS">VISUALS<span>.</span></div>
+        <nav>
+            <a href="#info">Информация</a>
+            <a href="#catalog">Купить</a>
+            <a href="#download-section">Загрузка</a>
+        </nav>
+    </header>
+
+    <section class="section hidden" id="info">
+        <div class="info-box">
+            <h2>System_Info.exe</h2>
+            <p>Добро пожаловать в <b>VISUALS HUB</b>. Данный софт предоставляет пользователю исключительно <b>визуальные функции (визуалы)</b> для улучшения игрового опыта. Система работает на базе кастомных хуков, обеспечивая стабильную отрисовку (Overlay Priority: HIGH) без лишней нагрузки на ваш ПК.</p>
+            
+            <div class="rules-box">
+                <h3>[Условия покупки и возврата]</h3>
+                <ul>
+                    <li>Вы приобретаете <b>только визуальную часть</b> программного обеспечения.</li>
+                    <li>Возврат денежных средств осуществляется строго в том случае, если функционал (визуалы) не работает в течение <b>30 минут</b> с момента первого запуска и активации ключа.</li>
+                    <li>По истечении 30 минут любые претензии по работоспособности не рассматриваются, возврат не производится.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="catalog hidden" id="catalog">
+        <div class="product-card" id="tiltCard">
+            <img src="https://i.ibb.co/NgbyVsDg/2026-06-09-135930.png" alt="Sakura Menu Preview">
+            <h3>Sakura Menu</h3>
+            <p>Профессиональные визуалы и оверлей нового поколения.</p>
+            <div class="status-badge">Undetected</div>
+            <a href="https://funpay.com/users/20196596/" target="_blank" class="card-btn">ПРИОБРЕСТИ КЛЮЧ</a>
+        </div>
+    </section>
+
+    <section class="section hidden" id="download-section" style="padding-top: 0;">
+        <div class="terminal-box">
+            <h3 style="color: #fff; letter-spacing: 2px;">АВТОРИЗАЦИЯ И ЗАГРУЗКА</h3>
+            <p style="color: var(--text-passive); font-size: 14px; margin-top: 5px;">Введите купленный лицензионный ключ доступа для дешифровки loader.exe</p>
+            
+            <div class="terminal-input-group">
+                <input type="text" id="licenseKey" class="terminal-input" placeholder="XXXX-XXXX-XXXX..." autocomplete="off">
+                <button class="btn-verify" id="verifyBtn">ПРОВЕРИТЬ</button>
+            </div>
+            
+            <div id="terminalStatus">> Ожидание ввода ключа...</div>
+            <a href="#" id="downloadLink" class="download-btn" target="_blank">СКАЧАТЬ ПРОГРАММУ</a>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 50px; color: #444; font-size: 12px; letter-spacing: 2px; text-transform: uppercase;">
+        <p>&copy; 2026 PC team. Secure Connection.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
